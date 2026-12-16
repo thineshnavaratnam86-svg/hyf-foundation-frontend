@@ -4,7 +4,7 @@
 
 A collection of frontend practice mini-apps built with **HTML**, **CSS**, and **JavaScript** as part of my web development training at HackYourFuture[span_0](start_span)[span_0](end_span).
 
-## Projects Included
+## Projects Included.
 
 ### 1. House Oracle (`house.html`, `house.css`, `house.js`, `oracle-2.svg`)
 
